@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pritesh weds Ritika · 10.02.2027</title>
+<meta name="description" content="With the blessings of our families, you are invited to the wedding of Pritesh with Ritika on 9th & 10th February 2027 at Harmony Garden, Banswara.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pritesh weds Ritika">
+<meta property="og:title" content="Pritesh weds Ritika 💍 · 9 & 10 February 2027">
+<meta property="og:description" content="You are cordially invited · Harmony Garden, Banswara · Tap to open your invitation 💌">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<meta name="theme-color" content="#6b0f1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#6b0f1a; --wine:#4a0a12; --rose:#9c1c2b; --saffron:#e8792b; --marigold:#f2b632;
+  --blue:#123f9c; --sky:#2f7fe0; --teal:#0f7a74; --pink:#d23f7a; --green:#2c8a3e;
+  --gold:#c9a24a; --gold-l:#f1dc9f; --gold-d:#94692a;
+  --cream:#fbf3e4; --paper:#f8eedb; --ink:#4b1a1f; --muted:#7c5a52;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.5;overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+.caps{font-family:"Cinzel",serif;letter-spacing:.2em;text-transform:uppercase}
+.script{font-family:"Great Vibes",cursive;font-weight:400}
+.royal{font-family:"Cinzel Decorative","Cinzel",serif}
+body.hi .royal, body.hi .caps, body.hi h2{font-family:"Tiro Devanagari Hindi",serif;letter-spacing:.02em}
+.gold-text{background:linear-gradient(100deg,var(--gold-d),var(--gold-l) 35%,var(--gold) 55%,var(--gold-l) 75%,var(--gold-d));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shimmer 6s linear infinite}
+@keyframes shimmer{to{background-position:200% center}}
+svg{display:block}
+
+/* ============ PALACE DOOR INTRO ============ */
+#door{position:fixed;inset:0;z-index:60;perspective:1600px;background:radial-gradient(ellipse at 50% 45%,#fff6dc 0,#f3d48a 30%,#a8641f 70%,#3a1206 100%);cursor:pointer;overflow:hidden}
+#door .wall{position:absolute;inset:0;background:
+  radial-gradient(circle at 50% 0,rgba(255,220,150,.25),transparent 60%),
+  repeating-linear-gradient(90deg,#7a2a14 0 2px,transparent 2px 46px),
+  linear-gradient(#8e3a1a,#5b1c0c);opacity:1;transition:opacity 1.2s 1.4s}
+#door .frame{position:absolute;left:50%;top:50%;width:min(86vw,460px);height:min(82vh,700px);transform:translate(-50%,-50%);}
+#door .arch-out{position:absolute;inset:-22px -22px -10px;clip-path:url(#archClip);background:
+  repeating-conic-gradient(from 0deg at 50% 100%,#1f5fbf 0 3deg,#0f2f7a 3deg 6deg);box-shadow:inset 0 0 0 6px var(--gold)}
+#door .arch-out::after{content:"";position:absolute;inset:10px;clip-path:url(#archClip);background:linear-gradient(#f1dc9f,#c9a24a 40%,#94692a)}
+#door .opening{position:absolute;inset:0;clip-path:url(#archClip);background:radial-gradient(ellipse at 50% 60%,#fffbe9,#ffe9a8 40%,#f2b632 80%);overflow:hidden}
+#door .opening .glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#fff 0,rgba(255,255,255,0) 60%);opacity:0;transition:opacity 1.6s .6s}
+#door .leaf{position:absolute;top:0;bottom:0;width:50%;transition:transform 2.4s cubic-bezier(.6,.05,.2,1);transform-style:preserve-3d}
+#door .leaf.l{left:0;transform-origin:left center}
+#door .leaf.r{right:0;transform-origin:right center}
+#door .leaf svg{width:100%;height:100%}
+#door.open .leaf.l{transform:rotateY(-108deg)}
+#door.open .leaf.r{transform:rotateY(108deg)}
+#door.open .opening .glow{opacity:1}
+#door.open .wall{opacity:.0}
+#door .tag{position:absolute;left:0;right:0;text-align:center;color:#fff4d6;text-shadow:0 2px 10px rgba(0,0,0,.6);z-index:3;transition:opacity .6s}
+#door .tag.top{top:max(18px,env(safe-area-inset-top))}
+#door .tag.bot{bottom:max(22px,env(safe-area-inset-bottom))}
+#door .tag .script{font-size:clamp(34px,9vw,52px);line-height:1.1;color:var(--gold-l)}
+#door .tag .caps{font-size:12px}
+#door.open .tag{opacity:0}
+#door .knock{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);z-index:4;width:78px;height:78px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fff2c2,#d9b25a 45%,#7d5520);box-shadow:0 0 0 3px rgba(255,236,170,.4),0 6px 18px rgba(0,0,0,.5);display:grid;place-items:center;font-family:"Cinzel Decorative";font-weight:700;color:#5a2a0a;font-size:20px;animation:pulse 2s ease-in-out infinite;transition:opacity .5s}
+#door.open .knock{opacity:0}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(255,236,170,0),0 6px 18px rgba(0,0,0,.5)}}
+#door.gone{opacity:0;pointer-events:none;transition:opacity 1s}
+
+/* ============ FLOATING BUTTONS / PETALS ============ */
+#music,#langBtn{position:fixed;z-index:40;border:1px solid rgba(201,162,74,.8);background:rgba(107,15,26,.88);color:var(--gold-l);cursor:pointer;backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .6s}
+body.opened #music,body.opened #langBtn{opacity:1;pointer-events:auto}
+#music{right:14px;bottom:16px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+#music svg{width:20px;height:20px}
+#music.playing svg{animation:spin 5s linear infinite}
+#langBtn{right:14px;top:14px;border-radius:30px;padding:6px 14px;font-family:"Tiro Devanagari Hindi","Cinzel",serif;font-size:15px}
+@keyframes spin{to{transform:rotate(360deg)}}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:35;overflow:hidden}
+.petal{position:absolute;top:-30px;border-radius:70% 0 70% 0;opacity:.85;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--r));opacity:.2}}
+
+/* ============ COMMON ============ */
+section{position:relative;overflow:hidden}
+.paper{background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+  radial-gradient(ellipse at 50% 0,#fffaf0,var(--paper) 70%);padding:80px 22px;text-align:center}
+.wrap{position:relative;z-index:2;max-width:560px;margin:0 auto}
+h2{font-family:"Cinzel",serif;font-weight:600;letter-spacing:.12em;color:var(--maroon);font-size:clamp(26px,7vw,36px);line-height:1.2;text-transform:uppercase}
+.kicker{font-family:"Great Vibes",cursive;color:var(--gold-d);font-size:30px;line-height:1;margin-bottom:4px}
+body.hi .kicker{font-family:"Tiro Devanagari Hindi";font-size:20px}
+.divider{width:190px;height:24px;margin:16px auto}
+.mandala{position:absolute;z-index:0;width:240px;height:240px;pointer-events:none;animation:spin 90s linear infinite;opacity:.92}
+.mandala.l{left:-185px;top:40px}
+.mandala.r{right:-185px;bottom:30px;animation-direction:reverse}
+@media (min-width:760px){.mandala{width:340px;height:340px}.mandala.l{left:-170px}.mandala.r{right:-170px}}
+.mandala svg{width:100%;height:100%}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.15s}.d2{transition-delay:.3s}.d3{transition-delay:.45s}.d4{transition-delay:.6s}
+.btn{display:inline-block;margin-top:22px;padding:12px 26px;border-radius:40px;border:1.5px solid var(--gold);color:var(--maroon);background:transparent;font-family:"Cinzel",serif;font-size:13px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:.3s}
+.btn:hover{background:var(--maroon);color:var(--gold-l)}
+.btn.solid{background:linear-gradient(#f1dc9f,#c9a24a);color:var(--wine);border-color:#f1dc9f;font-weight:600}
+.btn.solid:hover{filter:brightness(1.08)}
+.tagline{font-family:"Cinzel",serif;font-size:12px;letter-spacing:.22em;color:var(--gold-d);margin-top:26px;text-transform:uppercase}
+.border-band{height:16px;background:
+  repeating-linear-gradient(90deg,var(--maroon) 0 14px,var(--gold) 14px 16px,var(--blue) 16px 30px,var(--gold) 30px 32px,var(--saffron) 32px 46px,var(--gold) 46px 48px);box-shadow:inset 0 2px 0 var(--gold-l),inset 0 -2px 0 var(--gold-d)}
+
+/* ============ PAGE 1 : NAMES ============ */
+#names{min-height:100svh;display:grid;place-items:center;padding:60px 22px}
+#names .wrap{max-width:600px}
+.n-small{font-family:"Cinzel",serif;letter-spacing:.3em;color:var(--gold-d);font-size:13px;text-transform:uppercase}
+.n-big{font-family:"Cinzel Decorative",serif;font-weight:700;color:var(--maroon);font-size:clamp(48px,15vw,92px);line-height:1.05;letter-spacing:.02em}
+body.hi .n-big{font-family:"Tiro Devanagari Hindi";font-weight:400}
+.n-amp{font-family:"Great Vibes",cursive;color:var(--gold-d);font-size:clamp(42px,11vw,64px);line-height:1;margin:6px 0}
+.shubh{font-family:"Tiro Devanagari Hindi",serif;font-size:26px;margin-bottom:16px}
+.n-date{margin-top:22px;font-family:"Cinzel",serif;font-size:18px;letter-spacing:.35em;color:var(--ink)}
+.scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--gold-d);font-size:14px;font-style:italic}
+.scroll-cue span{width:1.5px;height:34px;background:linear-gradient(var(--gold),transparent);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ============ PAGE 2 : PALACE ============ */
+#palace{min-height:100svh;display:flex;align-items:flex-start;justify-content:center;text-align:center;color:#fff}
+#palace .bg{position:absolute;inset:0;background:url(assets/hero.webp) center 62%/cover no-repeat;transform:scale(1.12);transition:transform 8s ease-out}
+#palace.in .bg{transform:scale(1)}
+#palace .haze{position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,10,20,.62) 0,rgba(60,10,20,.2) 40%,rgba(0,0,0,0) 60%,rgba(40,8,14,.55))}
+#palace .in-txt{position:relative;z-index:2;padding:calc(70px + env(safe-area-inset-top)) 20px 40px}
+#palace .p-k{font-family:"Great Vibes",cursive;font-size:30px;color:var(--gold-l)}
+body.hi #palace .p-k{font-family:"Tiro Devanagari Hindi";font-size:20px}
+#palace .p-names{font-family:"Cinzel Decorative",serif;font-weight:700;font-size:clamp(40px,12vw,76px);line-height:1.05;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+body.hi #palace .p-names{font-family:"Tiro Devanagari Hindi";font-weight:400}
+#palace .p-names .amp{display:block;font-family:"Great Vibes",cursive;font-weight:400;font-size:.62em;color:var(--gold-l)}
+#palace .p-info{position:absolute;z-index:2;left:0;right:0;bottom:calc(30px + env(safe-area-inset-bottom));padding:0 20px}
+#palace .p-date{font-family:"Cinzel",serif;letter-spacing:.2em;font-size:19px}
+#palace .p-venue{font-style:italic;font-size:18px;opacity:.95}
+
+/* date jharokha banner */
+.banner{display:inline-block;margin:0 auto;padding:22px 34px;background:linear-gradient(#8a1523,#5a0b15);color:var(--gold-l);border:3px solid var(--gold);outline:6px solid var(--marigold);outline-offset:-1px;box-shadow:0 0 0 12px #c8322f,0 18px 30px rgba(80,10,20,.3);border-radius:6px;position:relative}
+.banner .b-day{font-family:"Cinzel",serif;letter-spacing:.3em;font-size:14px}
+.banner .b-date{font-family:"Cinzel",serif;font-size:24px;letter-spacing:.12em}
+body.hi .banner .b-day,body.hi .banner .b-date{font-family:"Tiro Devanagari Hindi"}
+
+/* ============ PAGE 3 : INVITATION ============ */
+#invite .ganesh{width:84px;height:84px;margin:0 auto 6px}
+.values{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;font-family:"Cinzel",serif;font-size:12px;letter-spacing:.18em;color:var(--maroon);text-transform:uppercase}
+.values span+span::before{content:"✦";margin-right:10px;color:var(--gold)}
+.blessing{font-style:italic;color:var(--muted);font-size:19px}
+.gp{font-family:"Cinzel",serif;font-size:16px;letter-spacing:.06em;color:var(--maroon);margin-top:6px}
+body.hi .gp{font-family:"Tiro Devanagari Hindi"}
+.parents{margin-top:16px;font-size:19px}
+.parents b{font-family:"Cinzel",serif;font-weight:600;color:var(--maroon);font-size:17px;letter-spacing:.04em;display:inline-block;margin-bottom:4px}
+body.hi .parents b{font-family:"Tiro Devanagari Hindi"}
+.big-name{font-family:"Great Vibes",cursive;font-size:clamp(58px,17vw,86px);line-height:1.05;color:var(--maroon)}
+body.hi .big-name{font-family:"Tiro Devanagari Hindi";font-size:52px}
+.with{font-family:"Cinzel",serif;font-size:13px;letter-spacing:.4em;color:var(--gold-d);text-transform:uppercase}
+.daughter{font-size:18px;margin-top:8px}
+.daughter small{display:block;font-family:"Cinzel",serif;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-d)}
+body.hi .daughter small{font-family:"Tiro Devanagari Hindi";font-size:14px;letter-spacing:0}
+.quote{margin-top:24px;font-style:italic;font-size:20px;color:var(--maroon)}
+.pr{margin-top:18px;font-family:"Cinzel Decorative",serif;font-size:30px;color:var(--maroon)}
+.pr span{color:var(--rose);font-size:20px;vertical-align:middle}
+.hash{font-family:"Cinzel",serif;letter-spacing:.14em;color:var(--gold-d);font-size:14px;margin-top:6px}
+
+/* ============ COUNTDOWN ============ */
+.arches{display:flex;justify-content:center;gap:10px;margin:22px auto 8px}
+.arch-box{width:74px;height:98px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:12px;color:#fff;filter:drop-shadow(0 8px 10px rgba(80,20,10,.25))}
+.arch-box::before{content:"";position:absolute;inset:0;clip-path:url(#archClip);background:var(--c)}
+.arch-box::after{content:"";position:absolute;inset:6px 6px 6px;clip-path:url(#archClip);background:var(--maroon);box-shadow:inset 0 0 0 2px var(--gold)}
+.arch-box:nth-child(1){--c:linear-gradient(#f2b632,#e8792b)}
+.arch-box:nth-child(2){--c:linear-gradient(#4fa3ff,#123f9c)}
+.arch-box:nth-child(3){--c:linear-gradient(#ff7aa8,#c2185b)}
+.arch-box:nth-child(4){--c:linear-gradient(#5fd37a,#1d7a35)}
+.arch-box b,.arch-box span{position:relative;z-index:2}
+.arch-box b{font-family:"Cinzel",serif;font-size:28px;line-height:1;color:var(--gold-l)}
+.arch-box span{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-family:"Cinzel",serif;margin-top:6px}
+body.hi .arch-box span{font-family:"Tiro Devanagari Hindi";font-size:13px;letter-spacing:0}
+.std-card{margin:30px auto 0;max-width:380px;background:#fffaf0;border:1px solid rgba(201,162,74,.6);border-radius:10px;padding:26px 20px;box-shadow:0 20px 40px rgba(90,30,20,.12),inset 0 0 0 6px #fffaf0,inset 0 0 0 7px rgba(201,162,74,.5)}
+.std-card .s1{font-family:"Cinzel",serif;letter-spacing:.3em;font-size:12px;color:var(--gold-d)}
+.std-card .s2{font-family:"Great Vibes",cursive;font-size:44px;color:var(--maroon);line-height:1.1}
+body.hi .std-card .s2{font-family:"Tiro Devanagari Hindi";font-size:32px}
+.std-card .s3{font-family:"Cinzel Decorative",serif;font-size:40px;color:var(--maroon)}
+.std-card .s4{font-family:"Cinzel",serif;letter-spacing:.3em;font-size:14px}
+
+/* ============ ROYAL COUPLE ============ */
+.couple{display:flex;justify-content:center;gap:18px;margin-top:26px;flex-wrap:wrap}
+.jharokha{width:min(42vw,210px);text-align:center}
+.jh-frame{position:relative;aspect-ratio:3/4.2;padding:10px;background:var(--c);clip-path:url(#archClip);filter:drop-shadow(0 10px 18px rgba(60,10,10,.3))}
+.jh-frame::before{content:"";position:absolute;inset:7px;clip-path:url(#archClip);background:linear-gradient(#f1dc9f,#94692a)}
+.jh-frame .ph{position:absolute;inset:12px;clip-path:url(#archClip);overflow:hidden}
+.jh-frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.9)}
+.jharokha.g .jh-frame{--c:linear-gradient(#f2b632,#e8792b)}
+.jharokha.b .jh-frame{--c:linear-gradient(#ff7aa8,#b0124c)}
+.jh-role{font-family:"Great Vibes",cursive;font-size:26px;color:var(--gold-d);margin-top:10px;line-height:1}
+body.hi .jh-role{font-family:"Tiro Devanagari Hindi";font-size:16px}
+.jh-name{font-family:"Cinzel",serif;font-weight:600;letter-spacing:.14em;color:var(--maroon);font-size:18px}
+body.hi .jh-name{font-family:"Tiro Devanagari Hindi"}
+.jh-sub{font-size:15px;color:var(--muted);font-style:italic;line-height:1.3}
+
+/* ============ EVENTS : HANGING SCROLLS ============ */
+.scrolls{display:grid;gap:56px;margin-top:40px}
+.hang{position:relative;padding-top:56px;margin:0 auto;width:min(100%,400px)}
+.hang .strings{position:absolute;left:50%;top:0;width:150px;height:60px;transform:translateX(-50%)}
+.hang .nail{position:absolute;left:50%;top:-6px;width:16px;height:16px;border-radius:50%;transform:translateX(-50%);background:radial-gradient(circle at 35% 30%,#fff2c2,#b8892f 60%,#6b4a14)}
+.swing{transform-origin:50% -56px;animation:sway 5s ease-in-out infinite}
+.hang:nth-child(2) .swing{animation-delay:-1.2s}.hang:nth-child(3) .swing{animation-delay:-2.4s}.hang:nth-child(4) .swing{animation-delay:-3.6s}
+.swing:has([aria-expanded=true]),.swing:hover{animation-play-state:paused}
+@keyframes sway{0%,100%{transform:rotate(1.3deg)}50%{transform:rotate(-1.3deg)}}
+.rod{height:16px;border-radius:8px;background:linear-gradient(#f1dc9f,#c9a24a 50%,#7d5520);position:relative;margin:0 -16px;box-shadow:0 3px 6px rgba(0,0,0,.25)}
+.rod::before,.rod::after{content:"";position:absolute;top:-5px;width:24px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2c2,#c9a24a 55%,#6b4a14)}
+.rod::before{left:-12px}.rod::after{right:-12px}
+.cloth{position:relative;margin:0 4px;background:
+  linear-gradient(90deg,rgba(0,0,0,.18),transparent 8%,transparent 92%,rgba(0,0,0,.18)),
+  linear-gradient(#8a1523,#5a0b15);color:#fbe9c4;padding:20px 18px 26px;border-left:3px solid var(--gold);border-right:3px solid var(--gold);box-shadow:0 18px 30px rgba(60,10,15,.35)}
+.cloth::before{content:"";position:absolute;inset:8px;border:1px solid rgba(241,220,159,.55);pointer-events:none}
+.cloth .tassels{position:absolute;left:0;right:0;bottom:-22px;display:flex;justify-content:space-around}
+.cloth .tassels i{width:8px;height:22px;background:linear-gradient(var(--gold),var(--marigold));border-radius:0 0 4px 4px}
+.ch-art{position:relative;width:78%;margin:6px auto 12px;aspect-ratio:4/3.2}
+.ch-art::before{content:"";position:absolute;inset:-5px;clip-path:url(#archClip);background:linear-gradient(#f1dc9f,#94692a)}
+.ch-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:url(#archClip)}
+.ch-label{font-family:"Cinzel",serif;font-size:11px;letter-spacing:.22em;color:var(--gold-l);text-transform:uppercase}
+body.hi .ch-label{font-family:"Tiro Devanagari Hindi";font-size:14px;letter-spacing:0}
+.ch-title{font-family:"Cinzel Decorative",serif;font-size:25px;line-height:1.2;margin:4px 0;color:#fff4d6}
+body.hi .ch-title{font-family:"Tiro Devanagari Hindi"}
+.ch-sub{font-style:italic;color:var(--gold-l);font-size:18px}
+.ch-dia{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);margin:12px auto}
+.ch-desc{font-size:17px;opacity:.95}
+.ch-date{margin-top:10px;font-family:"Cinzel",serif;letter-spacing:.1em;font-size:14px;color:var(--gold-l)}
+body.hi .ch-date{font-family:"Tiro Devanagari Hindi"}
+.ch-btn{margin-top:14px;padding:9px 22px;border-radius:30px;border:1px solid var(--gold-l);background:transparent;color:var(--gold-l);font-family:"Cinzel",serif;letter-spacing:.14em;font-size:12px;cursor:pointer;text-transform:uppercase}
+body.hi .ch-btn{font-family:"Tiro Devanagari Hindi";font-size:15px;letter-spacing:0}
+.ch-btn[aria-expanded=true]{background:var(--gold-l);color:var(--wine)}
+.ch-more{margin-top:14px;text-align:left;background:rgba(255,240,210,.08);border:1px solid rgba(241,220,159,.35);border-radius:8px;padding:12px 14px;animation:drop .5s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
+.ch-when,.ch-venue{font-size:16px;color:var(--gold-l);text-align:center}
+.ch-row{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed rgba(241,220,159,.3)}
+.ch-row:last-of-type{border-bottom:0}
+.ch-row .ic{width:32px;height:32px;border-radius:50%;background:rgba(241,220,159,.15);display:grid;place-items:center;font-size:17px}
+.ch-row b{font-weight:600;font-size:17px}
+.ch-row .tm{text-align:right;font-family:"Cinzel",serif;font-size:14px;color:var(--gold-l);white-space:nowrap}
+body.hi .ch-row .tm{font-family:"Tiro Devanagari Hindi"}
+.ch-row .tm small{display:block;font-family:"Cormorant Garamond";font-style:italic;font-size:13px;opacity:.85}
+.ch-row.main b{color:#fff}
+.ch-row.main .ic{background:var(--gold);}
+
+/* ============ GALLERY ============ */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.gframe{position:relative;padding:10px;background:linear-gradient(135deg,#f1dc9f,#94692a 50%,#f1dc9f);border-radius:4px;box-shadow:0 14px 24px rgba(60,20,10,.25);transform:rotate(var(--t,0deg))}
+.gframe:nth-child(odd){--t:-1.5deg}.gframe:nth-child(even){--t:1.5deg}
+.gframe img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:3px solid #5a0b15}
+.gframe.wide{grid-column:1/-1}.gframe.wide img{aspect-ratio:3/2}
+
+/* ============ VENUE / RSVP (maroon cards) ============ */
+.m-card{position:relative;background:linear-gradient(160deg,#8a1523,#4a0a12);color:#fbe9c4;border-radius:14px;padding:30px 20px;box-shadow:0 24px 50px rgba(60,10,15,.35),inset 0 0 0 2px var(--gold),inset 0 0 0 8px #6b0f1a,inset 0 0 0 9px rgba(241,220,159,.6);text-align:center;margin-top:20px}
+.m-card .v-sub{font-family:"Great Vibes",cursive;font-size:28px;color:var(--gold-l)}
+body.hi .m-card .v-sub{font-family:"Tiro Devanagari Hindi";font-size:18px}
+.m-card .v-name{font-family:"Cinzel Decorative",serif;font-size:clamp(28px,8vw,40px);line-height:1.15;color:#fff4d6}
+body.hi .m-card .v-name{font-family:"Tiro Devanagari Hindi"}
+.m-card .v-addr{font-style:italic;font-size:18px;opacity:.95;margin-top:6px}
+.v-rows{margin:16px auto 0;display:grid;gap:8px;max-width:340px;text-align:left}
+.v-rows div{display:flex;gap:12px;align-items:center;font-size:17px}
+.v-rows i{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold-l)}
+.map{width:100%;height:240px;border:0;border-radius:10px;margin-top:18px;box-shadow:0 0 0 3px var(--gold)}
+.m-card .btn{color:var(--gold-l)}
+form{text-align:left;margin-top:10px}
+form label{display:block;font-size:16px;margin:12px 0 4px;color:var(--gold-l)}
+form input[type=text],form input[type=number],form input[type=date],form input[type=time],form textarea{width:100%;padding:11px 12px;border-radius:8px;border:1px solid rgba(241,220,159,.5);background:rgba(255,245,225,.95);font-family:inherit;font-size:17px;color:var(--ink)}
+fieldset{border:1px solid rgba(241,220,159,.35);border-radius:10px;padding:10px 14px 16px;margin-top:16px}
+legend{padding:0 8px;font-family:"Cinzel",serif;letter-spacing:.1em;font-size:14px;color:var(--gold-l)}
+body.hi legend{font-family:"Tiro Devanagari Hindi"}
+.rs-n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--wine);font-size:12px;margin-right:8px}
+.rs-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choice label,.events-check label{display:flex;align-items:center;gap:8px;color:#fbe9c4;margin:6px 0}
+.choice input,.events-check input{accent-color:var(--gold);width:18px;height:18px}
+.rs-err{color:#ffd0a0;min-height:22px;margin-top:10px;text-align:center}
+form .btn{display:block;width:100%;margin-top:14px}
+.thanks{text-align:center;padding:20px 0}
+.thanks h3{font-family:"Great Vibes",cursive;font-size:46px;color:var(--gold-l);font-weight:400}
+.rsvp-seal{width:86px;height:86px;margin:-70px auto 6px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2c2,#d9b25a 45%,#7d5520);display:grid;place-items:center;font-family:"Cinzel";font-weight:700;color:#5a2a0a;letter-spacing:.1em;box-shadow:0 8px 16px rgba(0,0,0,.35),0 0 0 4px #6b0f1a,0 0 0 6px var(--gold)}
+
+/* ============ CLOSING / VILLAGE ============ */
+#closing{background:linear-gradient(#fbf3e4,#f6d9a0);text-align:center;padding:70px 22px 0}
+#closing .names{font-family:"Cinzel Decorative",serif;font-size:clamp(34px,10vw,52px);margin-top:16px}
+body.hi #closing .names{font-family:"Tiro Devanagari Hindi"}
+.village{display:block;width:100%;height:auto;margin-top:30px}
+.camel{animation:walk 40s linear infinite}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(-520px)}}
+.foot{background:#5a0b15;color:var(--gold-l);text-align:center;padding:16px;font-size:14px;letter-spacing:.1em}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="locked">
+
+<!-- shared arch clip-path -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <clipPath id="archClip" clipPathUnits="objectBoundingBox">
+    <path d="M0 1 V0.36 Q0 0.2 0.16 0.14 Q0.34 0.09 0.42 0.05 Q0.47 0.02 0.5 0 Q0.53 0.02 0.58 0.05 Q0.66 0.09 0.84 0.14 Q1 0.2 1 0.36 V1 Z"/>
+  </clipPath>
+</svg>
+
+<!-- ================= PALACE DOOR INTRO ================= -->
+<div id="door" role="button" tabindex="0" aria-label="Open the invitation">
+  <div class="wall"></div>
+  <div class="tag top"><div class="caps" data-i18n="invited">You are cordially invited</div><div class="script" data-i18n="names">Pritesh &amp; Ritika</div></div>
+  <div class="frame">
+    <div class="arch-out"></div>
+    <div class="opening"><div class="glow"></div>
+      <div class="leaf l" id="leafL"></div>
+      <div class="leaf r" id="leafR"></div>
+    </div>
+  </div>
+  <div class="knock">P·R</div>
+  <div class="tag bot"><div class="caps" data-i18n="tapOpen">Tap the door to open</div></div>
+</div>
+
+<button id="langBtn" type="button" aria-label="Switch language / भाषा बदलें">हिंदी</button>
+<button id="music" type="button" aria-label="Play or pause music"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button>
+<audio id="bgm" src="assets/music.mp3" loop preload="auto"></audio>
+<div id="petals"></div>
+
+<main>
+  <!-- ================= PAGE 1 : NAMES ================= -->
+  <section id="names" class="paper">
+    <div class="mandala l" data-mandala></div><div class="mandala r" data-mandala></div>
+    <div class="wrap">
+      <div class="rv"><div class="shubh gold-text">॥ शुभ विवाह ॥</div></div>
+      <div class="n-small rv d1" data-i18n="theWedding">The wedding of</div>
+      <div class="n-big rv d2" data-i18n="groom">Pritesh</div>
+      <div class="n-amp rv d3">&amp;</div>
+      <div class="n-big rv d3" data-i18n="bride">Ritika</div>
+      <div class="n-date rv d4">10 · 02 · 2027</div>
+    </div>
+    <div class="scroll-cue"><em data-i18n="scroll">Scroll down</em><span></span></div>
+  </section>
+
+  <!-- ================= PAGE 2 : PALACE ================= -->
+  <section id="palace">
+    <div class="bg" role="img" aria-label="Palace mandap decorated with flowers"></div>
+    <div class="haze"></div>
+    <div class="in-txt">
+      <div class="p-k rv" data-i18n="together">Together with their families</div>
+      <div class="p-names rv d1" data-i18n="heroNames">Pritesh<span class="amp">weds</span>Ritika</div>
+    </div>
+    <div class="p-info rv d2">
+      <div class="p-date" data-i18n="bothDays">9 &amp; 10 February 2027</div>
+      <div class="p-venue" data-i18n="palaceVenue">Harmony Garden · Banswara, Rajasthan</div>
+    </div>
+  </section>
+  <div class="border-band"></div>
+
+  <!-- ================= PAGE 3 : INVITATION ================= -->
+  <section id="invite" class="paper">
+    <div class="mandala l" data-mandala></div><div class="mandala r" data-mandala></div>
+    <div class="wrap">
+      <div class="rv" style="margin-bottom:26px"><div class="banner"><div class="b-day" data-i18n="wedDay">Wednesday</div><div class="b-date" data-i18n="wedDate">10 February 2027</div></div></div>
+      <div class="ganesh rv" data-kalash></div>
+      <div class="values rv"><span data-i18n="v1">Live Pure</span><span data-i18n="v2">Be Kind</span><span data-i18n="v3">Be Non-Violent</span></div>
+      <svg class="divider rv" data-divider></svg>
+      <p class="blessing rv" data-i18n="blessing">With the blessings of our beloved Grandparents</p>
+      <div class="gp rv" data-i18n="gp1">Shri Chindu Ghanvat &amp; Shrimati Savitra Bai Ghanvat</div>
+      <p class="parents rv" data-i18n="parents"><b>Shri Santosh Ghanvat &amp; Shrimati Shilpa Ghanvat</b><br>cordially invite you to celebrate the wedding<br>of their beloved son</p>
+      <svg class="divider rv" data-divider></svg>
+      <div class="big-name rv" data-i18n="groom">Pritesh</div>
+      <div class="with rv" data-i18n="with">weds</div>
+      <div class="big-name rv" data-i18n="bride">Ritika</div>
+      <svg class="divider rv" data-divider></svg>
+      <div class="daughter rv" data-i18n="granddaughter"><small>Granddaughter of</small>Shri Shridhar Khasgiwala &amp; Shrimati Sumangala Khasgiwala</div>
+      <div class="daughter rv" data-i18n="daughter"><small>Daughter of</small>Shri Rajiv Khasgiwala &amp; Shrimati Ranjana Khasgiwala</div>
+      <p class="quote rv" data-i18n="quote">Two souls, one beautiful journey…<br>We would be honoured by your presence and blessings on this auspicious occasion.</p>
+      <div class="pr rv">P <span>♥</span> R</div>
+      <div class="hash rv" data-k="hashtag"></div>
+      <div class="tagline rv" data-i18n="bond">A Bond Beyond Time</div>
+    </div>
+  </section>
+
+  <!-- ================= COUNTDOWN ================= -->
+  <section id="countdown" class="paper" style="padding-top:40px">
+    <div class="mandala r" data-mandala style="top:-60px;bottom:auto"></div>
+    <div class="wrap">
+      <div class="kicker rv" data-i18n="cdKick">Counting the moments</div>
+      <h2 class="rv" data-i18n="cdTitle">Until the celebrations</h2>
+      <div class="arches rv d1">
+        <div class="arch-box"><b id="cdD">00</b><span data-i18n="days">Days</span></div>
+        <div class="arch-box"><b id="cdH">00</b><span data-i18n="hours">Hours</span></div>
+        <div class="arch-box"><b id="cdM">00</b><span data-i18n="mins">Mins</span></div>
+        <div class="arch-box"><b id="cdS">00</b><span data-i18n="secs">Secs</span></div>
+      </div>
+      <div class="std-card rv d2">
+        <div class="s1" data-i18n="please">Please</div>
+        <div class="s2" data-i18n="saveDate">Save the Date</div>
+        <div class="s3">9 &amp; 10</div>
+        <div class="s4" data-i18n="febYear">February 2027</div>
+        <a class="btn" id="calBtn" target="_blank" rel="noopener" data-i18n="save">✦ Save the date</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ROYAL COUPLE ================= -->
+  <section id="couple" class="paper" style="padding-top:30px">
+    <div class="mandala l" data-mandala></div>
+    <div class="wrap">
+      <div class="kicker rv" data-i18n="meet">Introducing</div>
+      <h2 class="rv" data-i18n="royalCouple">The Royal Couple</h2>
+      <svg class="divider rv" data-divider></svg>
+      <div class="couple">
+        <div class="jharokha g rv d1">
+          <div class="jh-frame"><div class="ph"><img src="assets/haldi.webp" alt="Pritesh" style="transform-origin:80% 22%"></div></div>
+          <div class="jh-role" data-i18n="theGroom">The Groom</div>
+          <div class="jh-name" data-i18n="groomUp">PRITESH</div>
+          <div class="jh-sub" data-i18n="groomSub">Son of Shri Santosh &amp; Shrimati Shilpa Ghanvat</div>
+        </div>
+        <div class="jharokha b rv d2">
+          <div class="jh-frame"><div class="ph"><img src="assets/haldi.webp" alt="Ritika" style="transform-origin:20% 22%"></div></div>
+          <div class="jh-role" data-i18n="theBride">The Bride</div>
+          <div class="jh-name" data-i18n="brideUp">RITIKA</div>
+          <div class="jh-sub" data-i18n="brideSub">Daughter of Shri Rajiv &amp; Shrimati Ranjana Khasgiwala</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="border-band"></div>
+
+  <!-- ================= EVENTS ================= -->
+  <section id="events" class="paper">
+    <div class="mandala l" data-mandala></div><div class="mandala r" data-mandala></div>
+    <div class="wrap">
+      <div class="kicker rv" data-i18n="evKick">Join us for</div>
+      <h2 class="rv" data-i18n="events">The Royal Festivities</h2>
+      <svg class="divider rv" data-divider></svg>
+      <div class="scrolls" id="chapters"></div>
+      <div class="tagline rv" style="margin-top:50px" data-i18n="tag1">Celebration · Togetherness · Happiness</div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section id="gallery" class="paper" style="padding-top:30px">
+    <div class="wrap">
+      <div class="kicker rv" data-i18n="galKick">Moments to treasure</div>
+      <h2 class="rv" data-i18n="gallery">Royal Gallery</h2>
+      <svg class="divider rv" data-divider></svg>
+      <div class="gallery">
+        <div class="gframe wide rv"><img src="assets/wedding.webp" alt="Wedding mandap" loading="lazy"></div>
+        <div class="gframe rv d1"><img src="assets/haldi.webp" alt="Haldi" loading="lazy" style="object-position:50% 30%"></div>
+        <div class="gframe rv d2"><img src="assets/sangeet.webp" alt="Sangeet" loading="lazy" style="object-position:50% 30%"></div>
+        <div class="gframe wide rv"><img src="assets/family.webp" alt="Family" loading="lazy" style="object-position:50% 35%"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VENUE ================= -->
+  <section id="venue" class="paper" style="padding-top:30px">
+    <div class="mandala r" data-mandala></div>
+    <div class="wrap">
+      <div class="kicker rv" data-i18n="venueKick">Join us at</div>
+      <h2 class="rv" data-i18n="venue">The Venue</h2>
+      <div class="m-card rv">
+        <div class="v-sub" data-i18n="venueSub">Venue for all functions</div>
+        <div class="v-name" data-i18n="venueName">Harmony Garden</div>
+        <div class="v-addr" data-i18n="venueAddr">Sindhi Colony, Ratlam Road, Banswara, Rajasthan</div>
+        <div class="v-rows">
+          <div><i>✦</i><span data-i18n="vDay1">Tuesday, 9 February 2027</span></div>
+          <div><i>✦</i><span data-i18n="vDay2">Wednesday, 10 February 2027</span></div>
+        </div>
+        <iframe class="map" id="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Venue map"></iframe>
+        <a class="btn solid" id="mapBtn" target="_blank" rel="noopener" data-i18n="directions">⌖ Get directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RSVP ================= -->
+  <section id="rsvp" class="paper" style="padding-top:40px">
+    <div class="mandala l" data-mandala></div>
+    <div class="wrap">
+      <div class="kicker rv" data-i18n="rsvpKick">Will you join us?</div>
+      <h2 class="rv" data-i18n="rsvpTitle">Kindly confirm your presence</h2>
+      <p class="rv" style="margin-top:8px;font-style:italic" data-i18n="rsvpLead">To help us prepare for a joyful celebration, please let us know if you can join us.</p>
+      <div class="m-card rv" style="margin-top:70px">
+        <div class="rsvp-seal">RSVP</div>
+        <form id="rsvpForm" novalidate>
+          <fieldset>
+            <legend><span class="rs-n">1</span><span data-i18n="rs1">Guest Name</span></legend>
+            <input type="text" id="fName" required autocomplete="name" maxlength="80" data-ph="fNamePh" placeholder="Full name" aria-label="Guest name">
+            <label for="fCount" data-i18n="fCount">Number of guests</label>
+            <input type="number" id="fCount" min="1" max="20" value="1" inputmode="numeric">
+          </fieldset>
+          <div id="travelBlock">
+            <fieldset>
+              <legend><span class="rs-n">2</span><span data-i18n="rs3">Arrival in Banswara</span></legend>
+              <div class="rs-two">
+                <div><label for="fArrD" data-i18n="date">Date</label><input type="date" id="fArrD" min="2027-02-01" max="2027-02-15" value="2027-02-09"></div>
+                <div><label for="fArrT" data-i18n="time">Time</label><input type="time" id="fArrT"></div>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend><span class="rs-n">3</span><span data-i18n="rs4">Departure from Banswara</span></legend>
+              <div class="rs-two">
+                <div><label for="fDepD" data-i18n="date">Date</label><input type="date" id="fDepD" min="2027-02-01" max="2027-02-20" value="2027-02-10"></div>
+                <div><label for="fDepT" data-i18n="time">Time</label><input type="time" id="fDepT"></div>
+              </div>
+            </fieldset>
+          </div>
+          <fieldset>
+            <legend><span class="rs-n">4</span><span data-i18n="rs5">RSVP Confirmation</span></legend>
+            <div class="choice">
+              <label><input type="radio" name="att" value="yes" checked> <span data-i18n="yes">Joyfully accept</span></label>
+              <label><input type="radio" name="att" value="no"> <span data-i18n="no">Regretfully decline</span></label>
+            </div>
+            <div id="attendBlock">
+              <label data-i18n="fEvents">Which days will you attend?</label>
+              <div class="events-check" id="evChecks"></div>
+            </div>
+            <label for="fMsg" data-i18n="fMsg">Blessings for the couple (optional)</label>
+            <textarea id="fMsg" rows="3" data-ph="fMsgPh" placeholder="Write a little note…"></textarea>
+          </fieldset>
+          <div class="rs-err" id="rsErr" role="alert"></div>
+          <button class="btn solid" type="submit" data-i18n="fSend">Send RSVP</button>
+        </form>
+        <div class="thanks" id="thanks" hidden><h3 data-i18n="thanks">Thank you!</h3><p id="thanksMsg"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CLOSING ================= -->
+  <section id="closing">
+    <div class="wrap">
+      <h2 class="rv" data-i18n="closeTitle">We can't wait to celebrate with you!</h2>
+      <svg class="divider rv" data-divider></svg>
+      <p class="rv" style="font-style:italic" data-i18n="closeP">Your presence will make our celebration more special.</p>
+      <div class="names rv" style="color:var(--maroon)" data-i18n="names">Pritesh &amp; Ritika</div>
+      <div class="hash rv" data-k="hashtag"></div>
+      <div class="tagline rv" data-i18n="tag3">Grateful · Blessed · Together Always</div>
+      <button class="btn rv" id="shareBtn" type="button" data-i18n="share">↗ Share invitation</button>
+    </div>
+    <div id="village"></div>
+  </section>
+  <div class="foot" data-i18n="foot">With love · Ghanvat &amp; Khasgiwala families</div>
+</main>
+
+<script>
+/* =====================================================================
+   ✏️  EDIT EVERYTHING HERE — names, events, venue
+   ===================================================================== */
+const CONFIG = {
+  groom: "Pritesh",
+  bride: "Ritika",
+  // Countdown target = first function (Haldi & Carnival), India time
+  countdownISO: "2027-02-09T10:00:00+05:30",
+  hashtag: "#PritikaForever",
+  // Every RSVP is emailed here (via FormSubmit)
+  rsvpEmail: "Pritika10feb@gmail.com",
+  venueName: "Harmony Garden",
+  venueAddress: "Sindhi Colony, Ratlam Road, Banswara, Rajasthan",
+  mapsQuery: "Harmony Garden, Sindhi Colony, Ratlam Road, Banswara, Rajasthan",
+  venueShort: "Harmony Garden, Banswara", venueShort_hi: "हार्मनी गार्डन, बांसवाड़ा",
+  chapters: [
+    { img:"assets/family.webp", pos:"50% 40%",
+      label:"Chapter I · Auspicious Beginnings", label_hi:"अध्याय I · शुभ आरंभ",
+      title:"Blessings & Beginnings", title_hi:"आशीर्वाद एवं शुभारंभ",
+      sub:"Vanak · Mandap · Mamera", sub_hi:"वनक · मंडप · मामेरा",
+      desc:"Sacred rituals, family blessings and the joyful Mamera — as two families become one.",
+      desc_hi:"पवित्र रस्में, बड़ों का आशीर्वाद और खुशियों भरा मामेरा — जब दो परिवार एक होते हैं।",
+      date:"Tuesday, 9 February 2027", date_hi:"मंगलवार, 9 फ़रवरी 2027",
+      events:[] },   // nothing listed under "Details" for this chapter
+    { img:"assets/haldi.webp", pos:"50% 30%",
+      label:"Chapter II · The Haldi", label_hi:"अध्याय II · हल्दी",
+      title:"Sun, Fun & Splash", title_hi:"हल्दी की रौनक",
+      sub:"Haldi & Carnival", sub_hi:"हल्दी एवं कार्निवल",
+      desc:"A splash of turmeric, a riot of colours, games and laughter under the morning sun.",
+      desc_hi:"हल्दी के रंग, खेल-मस्ती और ढेर सारी हँसी — सुबह की सुनहरी धूप में।",
+      date:"Tuesday, 9 February 2027", date_hi:"मंगलवार, 9 फ़रवरी 2027", hideDate:true,
+      events:[ { name:"Haldi & Carnival", name_hi:"हल्दी एवं कार्निवल", time:"10:00 AM – 12:00 PM", time_hi:"सुबह 10:00 – दोपहर 12:00", icon:"🌼", main:true } ]},
+    { img:"assets/sangeet.webp", pos:"50% 30%",
+      label:"Chapter III · The Sangeet", label_hi:"अध्याय III · संगीत",
+      title:"Melodies & Moonlight", title_hi:"सुरों भरी शाम",
+      sub:"Sangeet Evening & Dinner", sub_hi:"संगीत संध्या एवं रात्रि भोज",
+      desc:"An evening of music, dance and dinner — come ready to celebrate!",
+      desc_hi:"संगीत, नृत्य और रात्रि भोज की एक यादगार शाम — झूमने के लिए तैयार रहिए!",
+      date:"Tuesday, 9 February 2027", date_hi:"मंगलवार, 9 फ़रवरी 2027", hideDate:true,
+      events:[ { name:"Sangeet Evening & Dinner", name_hi:"संगीत संध्या एवं रात्रि भोज", time:"6:00 PM", time_hi:"शाम 6:00", sub:"onwards", sub_hi:"से", icon:"🎶" } ]},
+    { img:"assets/wedding.webp", pos:"50% 50%",
+      label:"Chapter IV · The Sacred Union", label_hi:"अध्याय IV · पवित्र बंधन",
+      title:"Forever Begins", title_hi:"जीवन भर का साथ",
+      sub:"Baraat · Lagna · Ashirwad", sub_hi:"बारात · लग्न · आशीर्वाद",
+      desc:"Same values, new beginnings, a lifetime together — amid sacred rituals, two hearts begin their forever.",
+      desc_hi:"समान मूल्य, नई शुरुआत, जीवन भर का साथ — पवित्र रस्मों के बीच दो दिल एक हो जाते हैं।",
+      date:"Wednesday, 10 February 2027", date_hi:"बुधवार, 10 फ़रवरी 2027",
+      events:[
+        { name:"Baraat Welcome", name_hi:"बारात स्वागत", time:"11:00 AM", time_hi:"सुबह 11:00", icon:"🐎" },
+        { name:"Lagna Muhurat", name_hi:"लग्न मुहूर्त", time:"12:10 PM", time_hi:"दोपहर 12:10", icon:"🔥", main:true },
+        { name:"Ashirwad & Lunch", name_hi:"आशीर्वाद एवं भोजन", time:"12:30 PM", time_hi:"दोपहर 12:30", sub:"onwards", sub_hi:"से", icon:"🙏" },
+      ]},
+  ],
+  days: [
+    { short:"9 Feb · Wedding Celebrations", short_hi:"9 फ़रवरी · विवाह उत्सव" },
+    { short:"10 Feb · Wedding Ceremony", short_hi:"10 फ़रवरी · विवाह संस्कार" },
+  ],
+};
+
+const HI = {
+  invited:"आप सादर आमंत्रित हैं", names:"प्रितेश &amp; रितिका", tapOpen:"खोलने के लिए द्वार पर टैप करें",
+  theWedding:"शुभ विवाह", groom:"प्रितेश", bride:"रितिका", scroll:"नीचे स्क्रॉल करें",
+  together:"अपने परिवारों के साथ", heroNames:"प्रितेश<span class=\"amp\">संग</span>रितिका",
+  bothDays:"9 एवं 10 फ़रवरी 2027", palaceVenue:"हार्मनी गार्डन · बांसवाड़ा, राजस्थान",
+  wedDay:"बुधवार", wedDate:"10 फ़रवरी 2027",
+  v1:"शुद्ध जीवन", v2:"करुणा", v3:"अहिंसा",
+  blessing:"हमारे पूज्य दादा-दादी के शुभाशीर्वाद से",
+  gp1:"श्री चिंदू घनवट एवं श्रीमती सावित्रा बाई घनवट",
+  parents:"<b>श्री संतोष घनवट एवं श्रीमती शिल्पा घनवट</b><br>अपने सुपुत्र के शुभ विवाह में<br>आपको सादर आमंत्रित करते हैं",
+  with:"संग",
+  granddaughter:"<small>पौत्री</small>श्री श्रीधर खासगीवाला एवं श्रीमती सुमंगला खासगीवाला",
+  daughter:"<small>सुपुत्री</small>श्री राजीव खासगीवाला एवं श्रीमती रंजना खासगीवाला",
+  quote:"दो आत्माएँ, एक सुंदर सफ़र…<br>इस शुभ विवाह के मंगल अवसर पर आप सपरिवार सादर आमंत्रित हैं। आपकी उपस्थिति एवं आशीर्वाद हमारा सौभाग्य होगा।",
+  bond:"समय से परे एक बंधन",
+  cdKick:"पलों की गिनती", cdTitle:"उत्सव आरंभ होने में", days:"दिन", hours:"घंटे", mins:"मिनट", secs:"सेकंड",
+  please:"कृपया नोट करें", saveDate:"शुभ तिथि", febYear:"फ़रवरी 2027", save:"✦ कैलेंडर में जोड़ें",
+  meet:"मिलिए", royalCouple:"शाही जोड़ी", theGroom:"दूल्हा", theBride:"दुल्हन", groomUp:"प्रितेश", brideUp:"रितिका",
+  groomSub:"सुपुत्र श्री संतोष एवं श्रीमती शिल्पा घनवट", brideSub:"सुपुत्री श्री राजीव एवं श्रीमती रंजना खासगीवाला",
+  evKick:"आप सादर आमंत्रित हैं", events:"विवाह समारोह", tag1:"उत्सव · एकजुटता · खुशियाँ",
+  galKick:"यादगार पल", gallery:"शाही गैलरी",
+  venueKick:"यहाँ पधारें", venue:"विवाह स्थल", venueSub:"सभी कार्यक्रमों का स्थल", venueName:"हार्मनी गार्डन",
+  venueAddr:"सिंधी कॉलोनी, रतलाम रोड, बांसवाड़ा, राजस्थान", vDay1:"मंगलवार, 9 फ़रवरी 2027", vDay2:"बुधवार, 10 फ़रवरी 2027",
+  directions:"⌖ रास्ता देखें",
+  rsvpKick:"क्या आप पधारेंगे?", rsvpTitle:"कृपया अपनी उपस्थिति की पुष्टि करें",
+  rsvpLead:"हमारी तैयारी में सहायता के लिए कृपया बताएँ कि आप पधार रहे हैं।",
+  rs1:"अतिथि का नाम", rs3:"बांसवाड़ा आगमन", rs4:"बांसवाड़ा से प्रस्थान", rs5:"आरएसवीपी पुष्टि",
+  fCount:"कितने लोग आएँगे", date:"तारीख़", time:"समय", yes:"अवश्य आएँगे", no:"क्षमा करें, नहीं आ पाएँगे",
+  fEvents:"आप किस दिन पधारेंगे?", fMsg:"दूल्हा-दुल्हन के लिए संदेश (वैकल्पिक)", fMsgPh:"कुछ शुभ शब्द लिखें…", fNamePh:"पूरा नाम",
+  fSend:"आरएसवीपी भेजें", thanks:"धन्यवाद!",
+  closeTitle:"आपके साथ उत्सव मनाने की प्रतीक्षा है!", closeP:"आपकी उपस्थिति हमारे उत्सव को और भी विशेष बनाएगी।",
+  tag3:"कृतज्ञ · धन्य · सदा साथ", share:"↗ निमंत्रण साझा करें", foot:"स्नेह सहित · घनवट एवं खासगीवाला परिवार",
+};
+const TXT = {
+  en:{ details:"Click for details", hideDetails:"Hide details", needName:"Please write your name.", sending:"Sending…",
+       rsvpFail:"Could not send. Please try again.", copied:"Link copied ✓",
+       rsvpYes:n=>`Thank you, ${n}! We can't wait to celebrate with you. 🎉`, rsvpNo:n=>`Thank you, ${n}. You will be missed — we're grateful for your blessings. 🙏` },
+  hi:{ details:"विवरण देखें", hideDetails:"विवरण छुपाएँ", needName:"कृपया अपना नाम लिखें।", sending:"भेजा जा रहा है…",
+       rsvpFail:"भेजा नहीं जा सका। कृपया पुनः प्रयास करें।", copied:"लिंक कॉपी हुआ ✓",
+       rsvpYes:n=>`धन्यवाद, ${n}! आपके साथ उत्सव मनाने की प्रतीक्षा है। 🎉`, rsvpNo:n=>`धन्यवाद, ${n}। आपकी कमी खलेगी — आपके आशीर्वाद के लिए आभार। 🙏` },
+};
+/* ===================================================================== */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$$("[data-k]").forEach(el => { if (CONFIG[el.dataset.k] != null) el.textContent = CONFIG[el.dataset.k]; });
+
+/* ---------- ornaments ---------- */
+function mandala(){
+  const rings = [[10,96,'#0b2c78',18],[14,84,'#123f9c',14],[16,70,'#1f5fbf',11],[18,56,'#2f7fe0',8.5],[16,42,'#4fa3ff',6.5],[12,28,'#9fd0ff',5]];
+  let g = "";
+  for (const [n,r,c,w] of rings){
+    for (let i=0;i<n;i++){
+      const a = i*360/n;
+      g += `<path transform="rotate(${a} 100 100)" d="M100 ${100-r} q${w} ${r*.28} 0 ${r*.55} q${-w} ${-r*.27} 0 ${-r*.55}z" fill="${c}" stroke="#0a1f55" stroke-width=".5"/>`;
+      g += `<circle transform="rotate(${a+180/n} 100 100)" cx="100" cy="${100-r+2}" r="1.2" fill="#c9e6ff"/>`;
+    }
+  }
+  return `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="99" fill="#081c4f"/>${g}<circle cx="100" cy="100" r="12" fill="#f2b632" stroke="#0a1f55"/><circle cx="100" cy="100" r="5" fill="#123f9c"/></svg>`;
+}
+$$("[data-mandala]").forEach(el => el.innerHTML = mandala());
+$$("[data-divider]").forEach(el => {
+  const c = "#c9a24a";
+  el.setAttribute("viewBox","0 0 190 24");
+  el.innerHTML = `<g fill="none" stroke="${c}" stroke-width="1"><path d="M0 12 H70"/><path d="M120 12 H190"/><path d="M78 12 q8 -10 17 0 q9 10 17 0 q-8 -10 -17 0 q-9 10 -17 0z"/></g><circle cx="95" cy="12" r="2.4" fill="${c}"/><circle cx="66" cy="12" r="1.6" fill="${c}"/><circle cx="124" cy="12" r="1.6" fill="${c}"/>`;
+});
+$$("[data-kalash]").forEach(el => el.innerHTML = `<svg viewBox="0 0 100 100"><g fill="none" stroke="#c9a24a" stroke-width="2"><path d="M30 46 h40 q6 28 -8 40 h-24 q-14 -12 -8 -40z" fill="#9c1c2b"/><path d="M34 46 q16 -8 32 0" /><path d="M38 86 h24 l-4 8 h-16z" fill="#c9a24a"/></g><g fill="#2c8a3e" stroke="#1d5f2a"><path d="M50 40 q-14 -10 -24 -4 q12 2 24 4z"/><path d="M50 40 q14 -10 24 -4 q-12 2 -24 4z"/><path d="M50 40 q-6 -12 0 -20 q6 8 0 20z"/></g><circle cx="50" cy="30" r="9" fill="#e8792b" stroke="#c9a24a" stroke-width="2"/><path d="M50 58 l4 7 l-4 7 l-4 -7z" fill="#f1dc9f"/><text x="50" y="80" font-size="9" text-anchor="middle" fill="#f1dc9f" font-family="serif">卐</text></svg>`);
+
+/* carved door leaf */
+function leaf(flip){
+  const t = flip ? 'transform="translate(200 0) scale(-1 1)"' : "";
+  let studs = "";
+  for (let y=60;y<600;y+=42) for (const x of [16,184]) studs += `<circle cx="${x}" cy="${y}" r="4" fill="url(#stud)"/>`;
+  return `<svg viewBox="0 0 200 620" preserveAspectRatio="none"><defs>
+    <linearGradient id="wood${flip?1:0}" x1="0" x2="1"><stop offset="0" stop-color="#5a2410"/><stop offset=".5" stop-color="#8a4a20"/><stop offset="1" stop-color="#4a1c0c"/></linearGradient>
+    <radialGradient id="stud" cx=".35" cy=".3"><stop offset="0" stop-color="#fff2c2"/><stop offset=".6" stop-color="#c9a24a"/><stop offset="1" stop-color="#6b4a14"/></radialGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5fbf"/><stop offset="1" stop-color="#0b2c78"/></linearGradient></defs>
+    <g ${t}>
+    <rect width="200" height="620" fill="url(#wood${flip?1:0})"/>
+    <rect x="6" y="6" width="188" height="608" fill="none" stroke="#c9a24a" stroke-width="3"/>
+    <path d="M30 600 V250 Q30 190 100 160 Q170 190 170 250 V600 Z" fill="url(#tile)" stroke="#c9a24a" stroke-width="3"/>
+    <path d="M44 590 V256 Q44 206 100 180 Q156 206 156 256 V590 Z" fill="none" stroke="#f1dc9f" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <g transform="translate(100 330)" stroke="#f1dc9f" stroke-width="1.4">
+      <path d="M0 -60 q-22 20 -10 60 q-26 -10 -34 18 q30 -4 44 22 q14 -26 44 -22 q-8 -28 -34 -18 q12 -40 -10 -60z" fill="#2c8a3e"/>
+      <circle r="10" fill="#f2b632"/><circle r="4" fill="#9c1c2b"/>
+      <g fill="#0f7a74">${[0,40,80,120,160,200,240,280,320].map(a=>`<ellipse rx="6" ry="14" transform="rotate(${a}) translate(0 -46)"/>`).join("")}</g>
+      <g fill="#f2b632">${[0,40,80,120,160,200,240,280,320].map(a=>`<circle r="3" transform="rotate(${a}) translate(0 -54)"/>`).join("")}</g>
+    </g>
+    <g transform="translate(100 500)" fill="none" stroke="#f1dc9f" stroke-width="1.2">
+      <circle r="34"/><circle r="24"/>${[0,30,60,90,120,150].map(a=>`<ellipse rx="6" ry="24" transform="rotate(${a})" fill="rgba(242,182,50,.25)"/>`).join("")}
+    </g>
+    <path d="M10 140 Q100 40 190 140" fill="none" stroke="#c9a24a" stroke-width="2"/>
+    <g fill="#c9a24a">${[30,60,100,140,170].map(x=>`<circle cx="${x}" cy="${110 - Math.sin((x-10)/180*Math.PI)*45}" r="5"/>`).join("")}</g>
+    ${studs}
+    <rect x="186" y="300" width="10" height="50" rx="4" fill="url(#stud)"/>
+    </g></svg>`;
+}
+$("#leafL").innerHTML = leaf(false);
+$("#leafR").innerHTML = leaf(true);
+
+/* desert village footer */
+$("#village").innerHTML = `<svg class="village" viewBox="0 0 400 170" preserveAspectRatio="xMidYMax slice">
+  <circle cx="320" cy="60" r="26" fill="#f2b632" opacity=".85"/>
+  <path d="M0 120 Q80 95 160 115 T320 108 T400 112 V170 H0z" fill="#e9b96a"/>
+  <path d="M0 140 Q100 118 200 135 T400 130 V170 H0z" fill="#d99a48"/>
+  <g transform="translate(40 92)"><rect x="0" y="18" width="46" height="34" fill="#f6e3c0" stroke="#7d3b12"/><path d="M-6 20 L23 -8 L52 20z" fill="#b5651d" stroke="#7d3b12"/><rect x="17" y="30" width="12" height="22" fill="#7d3b12"/><path d="M4 26 h8 M34 26 h8" stroke="#9c1c2b" stroke-width="3"/><g fill="#123f9c"><circle cx="6" cy="44" r="2"/><circle cx="40" cy="44" r="2"/></g></g>
+  <g transform="translate(110 100)"><ellipse cx="20" cy="30" rx="22" ry="18" fill="#f6e3c0" stroke="#7d3b12"/><path d="M-4 22 L20 -6 L44 22z" fill="#c27a2c" stroke="#7d3b12"/><rect x="14" y="28" width="12" height="20" fill="#7d3b12"/></g>
+  <g transform="translate(60 70)" stroke="#5a2a0a" stroke-width="3" fill="none"><path d="M0 60 V0"/><path d="M0 10 q-20 -10 -30 0 M0 18 q22 -12 32 -2 M0 4 q6 -16 18 -12"/></g>
+  <g transform="translate(36 52)" fill="#2c8a3e"><circle cx="10" cy="10" r="14"/><circle cx="34" cy="8" r="12"/><circle cx="22" cy="-4" r="12"/><circle cx="46" cy="18" r="9"/><g fill="#e8792b"><circle cx="8" cy="6" r="2.5"/><circle cx="30" cy="12" r="2.5"/><circle cx="22" cy="-2" r="2.5"/></g></g>
+  <g class="camel"><g fill="#7d3b12" transform="translate(470 112)">${[0,60,120,180,240,300,360,420,480,540].map(x=>`<g transform="translate(${x} ${x%120?2:0}) scale(.55)"><path d="M0 0 q6-22 22-10 q10-18 24-2 q6 4 10-6 q4-10 12-8 q6 2 4 8 q-6 4-6 14 v10 h-4 v-10 q-10 8-26 6 v6 h-4 v-6 q-12 0-18 -2 v8h-4v-8 q-10 -2-10 -8z"/><rect x="10" y="10" width="3" height="18"/><rect x="40" y="10" width="3" height="18"/></g>`).join("")}</g></g>
+  <g transform="translate(250 96)"><path d="M0 40 q4-44 26-30 q18-24 38-2 q6 6 12-6 q6-14 18-12 q8 4 6 12 q-10 6-10 20 v40 h-6 v-26 q-16 12-38 10 v16 h-6 v-16 q-16 0-24-2 v18 h-6 v-18 q-14-4-12-22z" fill="#9a5a26" stroke="#5a2a0a"/><path d="M22 8 q14-10 34 0 l-4 10 h-26z" fill="#9c1c2b" stroke="#f2b632"/><g fill="#f2b632"><circle cx="30" cy="16" r="2"/><circle cx="40" cy="16" r="2"/><circle cx="50" cy="16" r="2"/></g><circle cx="100" cy="2" r="1.6" fill="#000"/></g>
+</svg>`;
+
+/* ---------- language ---------- */
+let LANG = "en";
+try { LANG = localStorage.getItem("lang-groom") === "hi" ? "hi" : "en"; } catch (_) {}
+const L = (o, f) => (LANG === "hi" && o[f + "_hi"] != null) ? o[f + "_hi"] : o[f];
+const T = k => TXT[LANG][k];
+const EN = {}, EN_PH = {};
+$$("[data-i18n]").forEach(el => { if (!(el.dataset.i18n in EN)) EN[el.dataset.i18n] = el.innerHTML; });
+$$("[data-ph]").forEach(el => { EN_PH[el.dataset.ph] = el.placeholder; });
+
+function renderSchedule(){
+  $("#chapters").innerHTML = CONFIG.chapters.map((c,i) => `
+    <div class="hang rv">
+      <svg class="strings" viewBox="0 0 150 60"><path d="M75 0 L8 58 M75 0 L142 58" stroke="#94692a" stroke-width="1.5" fill="none"/></svg>
+      <div class="nail"></div>
+      <div class="swing">
+        <div class="rod"></div>
+        <article class="cloth">
+          <div class="ch-art"><img src="${c.img}" alt="" loading="lazy" style="object-position:${c.pos||"50% 50%"}"></div>
+          <div class="ch-label">${esc(L(c,"label"))}</div>
+          <h3 class="ch-title">${esc(L(c,"title"))}</h3>
+          <div class="ch-sub">${esc(L(c,"sub"))}</div>
+          <div class="ch-dia"></div>
+          <p class="ch-desc">${esc(L(c,"desc"))}</p>
+          ${c.hideDate ? "" : `<div class="ch-date">${esc(L(c,"date"))}</div>`}
+          ${c.events.length ? `<button class="ch-btn" type="button" aria-expanded="false" aria-controls="chap${i}">${T("details")}</button>
+          <div class="ch-more" id="chap${i}" hidden>
+            <div class="ch-when">🗓 ${esc(L(c,"date"))}</div>
+            ${c.events.map(e => `<div class="ch-row ${e.main?"main":""}"><div class="ic">${e.icon}</div><b>${esc(L(e,"name"))}</b><div class="tm">${esc(L(e,"time"))}${e.sub?`<small>${esc(L(e,"sub"))}</small>`:""}</div></div>`).join("")}
+            <div class="ch-venue">📍 ${esc(L(CONFIG,"venueShort"))}</div>
+          </div>` : ""}
+          <div class="tassels">${"<i></i>".repeat(7)}</div>
+        </article>
+      </div>
+    </div>`).join("");
+  $("#evChecks").innerHTML = CONFIG.days.map(d => `<label><input type="checkbox" value="${esc(d.short)}" checked> ${esc(L(d,"short"))}</label>`).join("");
+}
+$("#chapters").addEventListener("click", e => {
+  const b = e.target.closest(".ch-btn"); if (!b) return;
+  const open = b.getAttribute("aria-expanded") !== "true";
+  b.setAttribute("aria-expanded", open);
+  $("#" + b.getAttribute("aria-controls")).hidden = !open;
+  b.textContent = T(open ? "hideDetails" : "details");
+});
+let opened = false;
+function setLang(l){
+  LANG = l;
+  try { localStorage.setItem("lang-groom", l); } catch (_) {}
+  document.documentElement.lang = l === "hi" ? "hi" : "en";
+  document.body.classList.toggle("hi", l === "hi");
+  $$("[data-i18n]").forEach(el => { const v = l === "hi" ? HI[el.dataset.i18n] : EN[el.dataset.i18n]; if (v != null) el.innerHTML = v; });
+  $$("[data-ph]").forEach(el => { const v = l === "hi" ? HI[el.dataset.ph] : EN_PH[el.dataset.ph]; if (v != null) el.placeholder = v; });
+  $("#langBtn").textContent = l === "hi" ? "English" : "हिंदी";
+  renderSchedule();
+  if (opened) armReveal();
+}
+$("#langBtn").onclick = () => setLang(LANG === "hi" ? "en" : "hi");
+
+/* ---------- map ---------- */
+const q = encodeURIComponent(CONFIG.mapsQuery);
+$("#map").src = `https://maps.google.com/maps?q=${q}&z=15&output=embed`;
+$("#mapBtn").href = `https://www.google.com/maps/search/?api=1&query=${q}`;
+
+/* ---------- countdown ---------- */
+const target = new Date(CONFIG.countdownISO).getTime();
+const pad = n => String(n).padStart(2,"0");
+function tick(){
+  const d = Math.max(0, target - Date.now())/1000;
+  $("#cdD").textContent = pad(Math.floor(d/86400));
+  $("#cdH").textContent = pad(Math.floor(d%86400/3600));
+  $("#cdM").textContent = pad(Math.floor(d%3600/60));
+  $("#cdS").textContent = pad(Math.floor(d%60));
+}
+tick(); setInterval(tick, 1000);
+
+/* ---------- calendar ---------- */
+$("#calBtn").href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+  + "&text=" + encodeURIComponent(`${CONFIG.groom} weds ${CONFIG.bride} 💍`)
+  + "&dates=20270209/20270211"
+  + "&location=" + encodeURIComponent(`${CONFIG.venueName}, ${CONFIG.venueAddress}`)
+  + "&details=" + encodeURIComponent(`Wedding celebration of ${CONFIG.groom} & ${CONFIG.bride}\n${location.href}`);
+
+/* ---------- reveal ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }), {threshold:.12});
+function armReveal(){ $$(".rv:not(.in), main section:not(.in)").forEach(el => io.observe(el)); }
+
+/* ---------- petals ---------- */
+const PETAL_COLORS = ["#e8792b","#f2b632","#b3263a","#d9485c","#f6c76b"];
+function petal(){
+  const p = document.createElement("span"), size = 8 + Math.random()*10;
+  p.className = "petal";
+  Object.assign(p.style,{left:Math.random()*100+"vw",width:size+"px",height:size*.8+"px",background:PETAL_COLORS[Math.random()*PETAL_COLORS.length|0],animationDuration:(6+Math.random()*6)+"s"});
+  p.style.setProperty("--dx",(Math.random()*160-80)+"px");
+  p.style.setProperty("--r",(Math.random()*720-360)+"deg");
+  $("#petals").appendChild(p);
+  p.addEventListener("animationend", () => p.remove());
+}
+const petalBurst = n => { for (let i=0;i<n;i++) setTimeout(petal, i*60); };
+
+/* ---------- music ---------- */
+const bgm = $("#bgm"), mBtn = $("#music");
+bgm.addEventListener("play", () => mBtn.classList.add("playing"));
+bgm.addEventListener("pause", () => mBtn.classList.remove("playing"));
+mBtn.onclick = () => bgm.paused ? bgm.play() : bgm.pause();
+
+/* ---------- open the palace door ---------- */
+const door = $("#door");
+function openDoor(){
+  if (door.classList.contains("open")) return;
+  door.classList.add("open");
+  bgm.volume = 0;
+  bgm.play().then(() => { let v = 0; const f = setInterval(() => { v = Math.min(.85, v+.05); bgm.volume = v; if (v >= .85) clearInterval(f); }, 150); }).catch(()=>{});
+  setTimeout(() => {
+    door.classList.add("gone");
+    document.body.classList.remove("locked");
+    document.body.classList.add("opened");
+    opened = true; armReveal(); petalBurst(45);
+    setTimeout(() => setInterval(() => { if (!document.hidden) petal(); }, 900), 3000);
+  }, 2300);
+  setTimeout(() => door.remove(), 3400);
+}
+door.addEventListener("click", openDoor);
+door.addEventListener("keydown", e => { if (e.key==="Enter"||e.key===" "){ e.preventDefault(); openDoor(); } });
+
+/* ---------- RSVP (emailed to the family) ---------- */
+function syncAttend(){ const no = $("input[name=att][value=no]").checked; $("#attendBlock").hidden = no; $("#travelBlock").hidden = no; }
+$$("input[name=att]").forEach(r => r.onchange = syncAttend);
+const fmtDate = v => v ? new Date(v+"T00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"}) : "—";
+const fmtTime = v => { if (!v) return ""; const [h,m] = v.split(":").map(Number); return `${(h%12)||12}:${pad(m)} ${h<12?"AM":"PM"}`; };
+$("#rsvpForm").onsubmit = async e => {
+  e.preventDefault();
+  const err = m => { $("#rsErr").textContent = m; };
+  const name = $("#fName").value.trim(), yes = $("input[name=att]:checked").value === "yes";
+  if (name.length < 2) { $("#fName").focus(); return err(T("needName")); }
+  err("");
+  const btn = $("#rsvpForm button[type=submit]"), label = btn.innerHTML;
+  btn.disabled = true; btn.textContent = T("sending");
+  const days = $$("#evChecks input:checked").map(i => i.value).join(", ");
+  const msg = $("#fMsg").value.trim();
+  const mail = { _subject:`RSVP: ${name} — ${yes?"Attending":"Not attending"} (Pritesh weds Ritika · groom's side)`, _template:"table", _captcha:"false",
+    "Guest name":name, "Invited by":"Pritesh's family (groom's side)", "RSVP": yes ? "Joyfully accepts" : "Regretfully declines" };
+  if (yes) Object.assign(mail, { "Number of guests":$("#fCount").value,
+    "Arrival in Banswara":`${fmtDate($("#fArrD").value)} ${fmtTime($("#fArrT").value)}`.trim(),
+    "Departure from Banswara":`${fmtDate($("#fDepD").value)} ${fmtTime($("#fDepT").value)}`.trim(),
+    "Days attending":days || "—" });
+  if (msg) mail["Message"] = msg;
+  try {
+    const r = await fetch(`https://formsubmit.co/ajax/${CONFIG.rsvpEmail}`, { method:"POST", headers:{"content-type":"application/json",accept:"application/json"}, body:JSON.stringify(mail) });
+    if (!r.ok) throw new Error(T("rsvpFail"));
+    $("#rsvpForm").hidden = true; $("#thanks").hidden = false;
+    $("#thanksMsg").textContent = yes ? T("rsvpYes")(name) : T("rsvpNo")(name);
+    if (yes) petalBurst(40);
+  } catch (ex) { err(ex.message || T("rsvpFail")); }
+  finally { btn.disabled = false; btn.innerHTML = label; }
+};
+
+/* ---------- share ---------- */
+$("#shareBtn").onclick = async () => {
+  const data = { title:`${CONFIG.groom} weds ${CONFIG.bride}`, text:"You're invited to our wedding! 💍 10.02.2027", url:location.href };
+  if (navigator.share) { try { await navigator.share(data); } catch(_){} }
+  else { try { await navigator.clipboard.writeText(location.href); $("#shareBtn").textContent = T("copied"); } catch(_){} }
+};
+
+setLang(LANG);
+</script>
+</body>
+</html>
