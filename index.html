@@ -594,6 +594,7 @@ body.hi .tagline{font-family:"Tiro Devanagari Hindi";letter-spacing:0;font-size:
       <div class="mcard rv" style="margin-top:72px">
         <div class="seal">RSVP</div>
         <form id="rsvpForm" novalidate>
+      <input id="fWeb" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <fieldset>
             <legend><span class="rs-n">1</span><span data-i18n="rs1">Guest Name</span></legend>
             <input type="text" id="fName" required autocomplete="name" maxlength="80" data-ph="fNamePh" placeholder="Full name" aria-label="Guest name">
@@ -1060,8 +1061,12 @@ $("#rsvpForm").onsubmit = async e => {
     "Days attending":days || "—" });
   if (msg) mail["Message"] = msg;
   try {
-    const r = await fetch(`https://formsubmit.co/ajax/${CONFIG.rsvpEmail}`, { method:"POST", headers:{"content-type":"application/json",accept:"application/json"}, body:JSON.stringify(mail) });
-    if (!r.ok) throw new Error(T("rsvpFail"));
+    const rec = { name, attending:yes, guests:$("#fCount").value, arrivalDate:$("#fArrD").value, arrivalTime:$("#fArrT").value,
+      departureDate:$("#fDepD").value, departureTime:$("#fDepT").value, days, message:msg, lang:LANG, website:($("#fWeb")||{}).value||"" };
+    const post = (url, body) => fetch(url, { method:"POST", headers:{"content-type":"application/json",accept:"application/json"}, body:JSON.stringify(body) }).then(r => { if (!r.ok) throw 0; });
+    // saved to the admin dashboard (/admin) and also emailed to the family
+    const [db, em] = await Promise.allSettled([ post("/api/rsvp", rec), post(`https://formsubmit.co/ajax/${CONFIG.rsvpEmail}`, mail) ]);
+    if (db.status === "rejected" && em.status === "rejected") throw new Error(T("rsvpFail"));
     $("#rsvpForm").hidden = true; $("#thanks").hidden = false;
     $("#thanksMsg").textContent = yes ? T("rsvpYes")(name) : T("rsvpNo")(name);
     if (yes) petalBurst(40);
