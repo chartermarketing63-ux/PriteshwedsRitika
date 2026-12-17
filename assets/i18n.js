@@ -1,0 +1,102 @@
+/* Hindi version of every text on the page (English lives in index.html).
+   Keys match data-i18n="…" / data-ph="…" attributes. */
+window.HI = {
+  invited: "आप सादर आमंत्रित हैं",
+  names: "प्रितेश &amp; रितिका",
+  tapOpen: "खोलने के लिए मुहर पर टैप करें",
+  heroNames: "प्रितेश<span class=\"amp\">संग</span>रितिका",
+  wed: "बुधवार",
+  scroll: "ऊपर स्क्रॉल करें",
+
+  navkar: "णमो अरिहंताणं<br>णमो सिद्धाणं<br>णमो आयरियाणं<br>णमो उवज्झायाणं<br>णमो लोए सव्व साहूणं ॥",
+  kuldevi: "॥ श्री कुलदेवी / कुलदेवता प्रसन्न ॥",
+  v1: "शुद्ध जीवन", v2: "करुणा", v3: "अहिंसा",
+  blessing: "हमारे पूज्य दादा-दादी के शुभाशीर्वाद से",
+  gp1: "श्री चिंदू घनवट एवं श्रीमती सावित्रा बाई घनवट",
+  and: "तथा",
+  gp2: "श्री श्रीधर खासगीवाला एवं श्रीमती सुमंगला खासगीवाला",
+  parents: "<b>श्री संतोष घनवट एवं श्रीमती शिल्पा घनवट</b><br>के सुपुत्र",
+  bride: "रितिका", with: "संग", groom: "प्रितेश",
+  daughter: "<small>सुपुत्री</small>श्री राजीव खासगीवाला एवं श्रीमती रंजना खासगीवाला",
+  granddaughter: "<small>पौत्री</small>श्री श्रीधर खासगीवाला एवं श्रीमती सुमंगला खासगीवाला",
+  quote: "दो आत्माएँ, एक सुंदर सफ़र…<br>इस शुभ विवाह के मंगल अवसर पर आप सपरिवार सादर आमंत्रित हैं। आपकी उपस्थिति एवं आशीर्वाद हमारा सौभाग्य होगा।",
+  bond: "समय से परे एक बंधन",
+
+  theWedding: "सादर आमंत्रण",
+  bothDays: "9 एवं 10 फ़रवरी 2027",
+  palaceVenue: "हार्मनी गार्डन · बांसवाड़ा, राजस्थान",
+  please: "कृपया नोट करें", saveDate: "शुभ तिथि", febYear: "फ़रवरी 2027",
+  cdTitle: "उत्सव आरंभ होने में",
+  days: "दिन", hours: "घंटे", mins: "मिनट", secs: "सेकंड",
+  save: "✦ कैलेंडर में जोड़ें",
+
+  events: "विवाह समारोह",
+  tag1: "उत्सव · एकजुटता · खुशियाँ",
+
+  venue: "विवाह स्थल",
+  venueSub: "सभी कार्यक्रमों का स्थल",
+  venueName: "हार्मनी गार्डन",
+  venueAddr: "सिंधी कॉलोनी, रतलाम रोड, बांसवाड़ा, राजस्थान",
+  directions: "⌖ रास्ता देखें",
+
+  fam: "शुभेच्छु",
+  tag2: "आस्था · परिवार · सदैव",
+
+  wTitle: "आशीर्वाद एवं शुभकामनाएँ",
+  wLead: "प्रितेश और रितिका के लिए अपना आशीर्वाद लिखें — सभी इसे यहाँ पढ़ सकेंगे।",
+  wSend: "✦ आशीर्वाद भेजें",
+  wMore: "और देखें",
+  wNamePh: "आपका नाम",
+  wMsgPh: "अपना आशीर्वाद लिखें…",
+
+  rsvpTitle: "कृपया अपनी उपस्थिति की पुष्टि करें",
+  rsvpLead: "हमारी तैयारी में सहायता के लिए कृपया बताएँ कि आप पधार रहे हैं।",
+  rsvpTap: "आरएसवीपी के लिए मुहर पर टैप करें",
+
+  closeTitle: "आपके साथ उत्सव मनाने की प्रतीक्षा है!",
+  closeP: "आपकी उपस्थिति हमारे उत्सव को और भी विशेष बनाएगी।",
+  tag3: "कृतज्ञ · धन्य · सदा साथ",
+  share: "↗ निमंत्रण साझा करें",
+
+  fTitle: "अपनी उपस्थिति की पुष्टि करें",
+  fName: "आपका नाम", fNamePh: "पूरा नाम",
+  rs1: "अतिथि का नाम", rs3: "बांसवाड़ा आगमन", rs4: "बांसवाड़ा से प्रस्थान", rs5: "आरएसवीपी पुष्टि",
+  date: "तारीख़", time: "समय",
+  aadhaarNote: "कृपया मुख्य अतिथि के आधार कार्ड (सामने की ओर) की साफ़ फ़ोटो अपलोड करें। यह होटल चेक-इन के लिए आवश्यक है और केवल परिवार के साथ साझा होगी।",
+  upTitle: "आधार कार्ड की फ़ोटो अपलोड करें", upSub: "फ़ोटो खींचने या गैलरी से चुनने के लिए टैप करें", upChange: "फ़ोटो बदलें",
+  fAtt: "क्या आप पधारेंगे?",
+  yes: "अवश्य आएँगे", no: "क्षमा करें, नहीं आ पाएँगे",
+  fCount: "कितने लोग आएँगे",
+  fEvents: "आप किस दिन पधारेंगे?",
+  fMsg: "दूल्हा-दुल्हन के लिए संदेश (वैकल्पिक)", fMsgPh: "कुछ शुभ शब्द लिखें…",
+  fSend: "आरएसवीपी भेजें",
+  thanks: "धन्यवाद!",
+};
+
+/* Messages created by the script */
+window.TXT = {
+  en: {
+    wEmpty: "Be the first to leave a blessing ✨",
+    wNeed: "Please write your name and a blessing.",
+    wSending: "Sending…",
+    wThanks: "Thank you for your blessing! 🙏",
+    wFail: "Couldn't send right now. Please try again.",
+    rsvpYes: n => `We can't wait to celebrate with you, ${n}! 💐`,
+    rsvpNo: n => `We'll miss you, ${n}. Thank you for your blessings 🙏`,
+    copied: "✓ Link copied",
+    details: "Click for details", hideDetails: "Hide details",
+    needName: "Please write the guest name.", needAadhaar: "Please upload a photo of the Aadhaar card.", sending: "Sending…", rsvpFail: "Couldn't send right now. Please check your internet and try again.",
+  },
+  hi: {
+    wEmpty: "सबसे पहले आशीर्वाद आप दीजिए ✨",
+    wNeed: "कृपया अपना नाम और आशीर्वाद लिखें।",
+    wSending: "भेजा जा रहा है…",
+    wThanks: "आपके आशीर्वाद के लिए धन्यवाद! 🙏",
+    wFail: "अभी भेजा नहीं जा सका। कृपया दोबारा प्रयास करें।",
+    rsvpYes: n => `${n} जी, आपके साथ उत्सव मनाने की प्रतीक्षा है! 💐`,
+    rsvpNo: n => `${n} जी, हमें आपकी कमी खलेगी। आपके आशीर्वाद के लिए धन्यवाद 🙏`,
+    copied: "✓ लिंक कॉपी हो गया",
+    details: "विवरण देखें", hideDetails: "विवरण छुपाएँ",
+    needName: "कृपया अतिथि का नाम लिखें।", needAadhaar: "कृपया आधार कार्ड की फ़ोटो अपलोड करें।", sending: "भेजा जा रहा है…", rsvpFail: "अभी भेजा नहीं जा सका। कृपया इंटरनेट जाँचें और दोबारा प्रयास करें।",
+  },
+};
